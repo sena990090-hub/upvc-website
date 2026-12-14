@@ -6,7 +6,7 @@
   <meta name="google-site-verification" content="lCwL7jzz3exbAq4B2oP_sRVLM0OMXhXoSTvlIozjdLA" />
   <title>دوروین اراک | درب و پنجره دوجداره UPVC — نمونه‌کار و استعلام قیمت آنی</title>
   <meta name="description" content="دوروین (Doorwin) در اراک، خیابان میرزای شیرازی — طراحی، ساخت و نصب حرفه‌ای درب و پنجره دوجداره UPVC با شیشه Low-E و عایق صدا. مشاهده نمونه‌کار و استعلام قیمت آنی. تماس: ۰۹۱۸۹۵۹۵۴۲۲" />
-  <meta name="keywords" content="دوروین اراک, درب و پنجره UPVC اراک, پنجره دوجداره اراک, قیمت پنجره UPVC اراک, نصب پنجره اراک, درودگر, Doorwin Arak, خیابان میرزای شیرازی اراک" />
+  <meta name="keywords" content="دوروین, دوروین اراک, Doorwin, درب و پنجره UPVC اراک, پنجره دوجداره اراک, قیمت پنجره UPVC اراک, نصب پنجره اراک, درودگر, خیابان میرزای شیرازی اراک" />
   <link rel="canonical" href="https://sena990090-hub.github.io/upvc-website/" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" />
   <style>
@@ -124,6 +124,16 @@
     .contact-info p { color: var(--muted); margin-bottom: 10px; }
     .contact-info a { color: var(--accent); font-weight: 700; }
 
+    .arak-banner {
+      background: linear-gradient(135deg, rgba(245,158,11,.12), rgba(56,189,248,.10));
+      border: 1px solid rgba(245,158,11,.3);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .arak-banner h3 { font-size: 1.1rem; margin-bottom: 4px; }
+    .arak-banner p { color: var(--muted); font-size: .9rem; margin: 0; }
+
     .float-tg {
       position: fixed; left: 18px; bottom: 18px; z-index: 60; width: 56px; height: 56px;
       border-radius: 50%; background: #229ED9; color: #fff;
@@ -136,6 +146,7 @@
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
     footer { padding: 40px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; text-align: center; }
+    footer a { color: var(--accent); }
     @media (max-width: 820px) {
       .nav-links { display: none; }
       .calc-box, .contact-box { grid-template-columns: 1fr; }
@@ -145,26 +156,56 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "دوروین (Doorwin) — درب و پنجره دوجداره UPVC",
-    "description": "طراحی، ساخت و نصب درب و پنجره دوجداره UPVC در اراک و حومه",
-    "telephone": "+989189595422",
-    "areaServed": { "@type": "City", "name": "اراک" },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر",
-      "addressLocality": "اراک",
-      "addressRegion": "مرکزی",
-      "addressCountry": "IR"
-    },
-    "openingHoursSpecification": [{
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
-      "opens": "09:00",
-      "closes": "20:00"
-    }],
-    "sameAs": [ "https://t.me/sina00126y" ],
-    "url": "https://sena990090-hub.github.io/upvc-website/"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sena990090-hub.github.io/upvc-website/#org",
+        "name": "دوروین",
+        "alternateName": ["Doorwin", "دوروین اراک", "Doorwin Arak"],
+        "url": "https://sena990090-hub.github.io/upvc-website/",
+        "telephone": "+989189595422",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر",
+          "addressLocality": "اراک",
+          "addressRegion": "مرکزی",
+          "addressCountry": "IR"
+        },
+        "sameAs": ["https://t.me/sina00126y"]
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://sena990090-hub.github.io/upvc-website/#business",
+        "name": "دوروین (Doorwin) — درب و پنجره دوجداره UPVC",
+        "description": "طراحی، ساخت و نصب درب و پنجره دوجداره UPVC در اراک و حومه",
+        "telephone": "+989189595422",
+        "parentOrganization": { "@id": "https://sena990090-hub.github.io/upvc-website/#org" },
+        "areaServed": { "@type": "City", "name": "اراک" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر",
+          "addressLocality": "اراک",
+          "addressRegion": "مرکزی",
+          "addressCountry": "IR"
+        },
+        "openingHoursSpecification": [{
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
+          "opens": "09:00",
+          "closes": "20:00"
+        }],
+        "sameAs": ["https://t.me/sina00126y"],
+        "url": "https://sena990090-hub.github.io/upvc-website/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sena990090-hub.github.io/upvc-website/#website",
+        "url": "https://sena990090-hub.github.io/upvc-website/",
+        "name": "دوروین اراک | درب و پنجره دوجداره UPVC",
+        "inLanguage": "fa-IR",
+        "publisher": { "@id": "https://sena990090-hub.github.io/upvc-website/#org" }
+      }
+    ]
   }
   </script>
 </head>
@@ -177,7 +218,7 @@
       <a href="#features">مزایا</a>
       <a href="#portfolio">نمونه‌کارها</a>
       <a href="#calc">استعلام قیمت</a>
-      <a href="#faq">اطلاعات فنی</a>
+      <a href="upvc-arak.html">پنجره UPVC اراک</a>
       <a href="#contact">تماس</a>
     </nav>
     <a class="btn btn-primary" href="#calc">استعلام قیمت</a>
@@ -216,6 +257,14 @@
         <h3>نصب تمیز و دقیق در اراک</h3>
         <p>اندازه‌گیری دقیق، ساخت سفارشی و نصب حرفه‌ای با نظافت کامل محل در اراک و شهرهای اطراف.</p>
       </div>
+    </div>
+
+    <div class="arak-banner reveal" style="margin-top:24px;">
+      <div>
+        <h3>صفحه اختصاصی درب و پنجره دوجداره UPVC در اراک</h3>
+        <p>جزئیات خدمات، اقلیم اراک، سوالات متداول و راه‌های تماس</p>
+      </div>
+      <a class="btn btn-primary" href="upvc-arak.html">مشاهده صفحه اراک</a>
     </div>
   </div>
 </section>
@@ -389,6 +438,7 @@
   <div class="container">
     <p>© <span id="year"></span> دوروین (Doorwin) در اراک — تمامی حقوق محفوظ است.</p>
     <p style="margin-top:8px;">آدرس: اراک، خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر • ساعات کاری: شنبه تا پنجشنبه ۹ تا ۲۰</p>
+    <p style="margin-top:6px;">صفحه مرتبط: <a href="upvc-arak.html">درب و پنجره دوجداره UPVC در اراک</a></p>
     <p style="margin-top:6px;">مدیریت: آقای درودگر • تلفن: ۰۹۱۸۹۵۹۵۴۲۲</p>
   </div>
 </footer>
@@ -454,4 +504,4 @@
   }
 </script>
 </body>
-  </html>
+</html>
