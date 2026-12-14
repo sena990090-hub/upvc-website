@@ -95,25 +95,52 @@
     .card h3 { margin-bottom: 8px; font-size: 1.08rem; }
     .card p { color: var(--muted); font-size: 0.92rem; }
 
+    /* نمونه‌کارها با عکس واقعی */
     .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
     .work-card {
       border-radius: var(--radius); overflow: hidden;
       border: 1px solid var(--border); background: var(--bg-soft);
+      transition: transform .3s, border-color .3s;
     }
+    .work-card:hover { transform: translateY(-4px); border-color: rgba(245,158,11,.4); }
     .work-thumb {
-      height: 190px;
-      background: linear-gradient(135deg, #1f2937, #111827);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--muted); font-size: 0.9rem; position: relative;
+      height: 220px;
+      position: relative;
       overflow: hidden;
+      cursor: pointer;
+      background: #111827;
     }
-    .work-thumb::after {
-      content: ""; position: absolute; inset: 0;
-      background: linear-gradient(180deg, transparent 40%, rgba(0,0,0,.55));
+    .work-thumb img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .45s ease;
     }
+    .work-card:hover .work-thumb img { transform: scale(1.06); }
     .work-info { padding: 16px; }
     .work-info h4 { margin-bottom: 4px; }
     .work-info p { color: var(--muted); font-size: 0.85rem; }
+
+    /* لایت‌باکس عکس */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(0, 0, 0, 0.88);
+      display: none; align-items: center; justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 100%; max-height: 90vh;
+      border-radius: 14px;
+      box-shadow: 0 20px 50px rgba(0,0,0,.6);
+    }
+    .lightbox-close {
+      position: absolute; top: 18px; left: 18px;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: rgba(255,255,255,.15); color: #fff;
+      border: none; font-size: 1.4rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
 
     .calc-box {
       display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px;
@@ -173,19 +200,14 @@
     "name": "دوروین (Doorwin) — درب و پنجره دوجداره UPVC",
     "description": "طراحی، ساخت و نصب درب و پنجره دوجداره UPVC در اراک و حومه",
     "telephone": "+989189595422",
-    "areaServed": {
-      "@type": "City",
-      "name": "اراک"
-    },
+    "areaServed": { "@type": "City", "name": "اراک" },
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "اراک",
       "addressRegion": "مرکزی",
       "addressCountry": "IR"
     },
-    "sameAs": [
-      "https://t.me/sina00126y"
-    ],
+    "sameAs": [ "https://t.me/sina00126y" ],
     "url": "https://sena990090-hub.github.io/upvc-website/"
   }
   </script>
@@ -245,32 +267,44 @@
 <section id="portfolio">
   <div class="container">
     <h2 class="section-title reveal">نمونه‌کارهای دوروین در اراک</h2>
-    <p class="section-sub reveal">به‌زودی عکس پروژه‌های واقعی در این بخش قرار می‌گیرد.</p>
+    <p class="section-sub reveal">روی هر عکس بزنید تا بزرگ‌تر ببینید.</p>
     <div class="portfolio-grid">
       <div class="work-card reveal">
-        <div class="work-thumb">عکس پروژه ۱ (ویلا / آپارتمان اراک)</div>
+        <div class="work-thumb" onclick="openLightbox('work1.jpg')">
+          <img src="work1.jpg" alt="پنجره و درب UPVC اجرا شده توسط دوروین در اراک - نمونه ۱" loading="lazy" />
+        </div>
         <div class="work-info">
-          <h4>پنجره بازشو سفید</h4>
-          <p>پروفیل استاندارد • شیشه Low-E • نصب در آپارتمان اراک</p>
+          <h4>درب و پنجره سفید UPVC</h4>
+          <p>اجرای دوروین در اراک • شیشه دوجداره • نصب تمیز</p>
         </div>
       </div>
       <div class="work-card reveal">
-        <div class="work-thumb">عکس پروژه ۲ (درب بالکن)</div>
+        <div class="work-thumb" onclick="openLightbox('work2.jpg')">
+          <img src="work2.jpg" alt="پنجره بازشو UPVC اجرا شده توسط دوروین در اراک - نمونه ۲" loading="lazy" />
+        </div>
         <div class="work-info">
-          <h4>درب بالکن لولایی</h4>
-          <p>طرح چوب • یراق آلمانی • عایق صوتی کامل</p>
+          <h4>پنجره بازشو با قاب طرح چوب</h4>
+          <p>پروفیل UPVC • شیشه دوجداره • نصب در اراک</p>
         </div>
       </div>
       <div class="work-card reveal">
-        <div class="work-thumb">عکس پروژه ۳ (پنجره ثابت)</div>
+        <div class="work-thumb" onclick="openLightbox('work3.jpg')">
+          <img src="work3.jpg" alt="پنجره UPVC سفید اجرا شده توسط دوروین در اراک - نمونه ۳" loading="lazy" />
+        </div>
         <div class="work-info">
-          <h4>پنجره ثابت بزرگ</h4>
-          <p>رنگ آنتراسیت • شیشه دوجداره آرگون‌دار</p>
+          <h4>پنجره سفید دوجداره</h4>
+          <p>عایق صدا و حرارت • اجرای اختصاصی دوروین</p>
         </div>
       </div>
     </div>
   </div>
 </section>
+
+<!-- لایت‌باکس -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" onclick="closeLightbox(event)">✕</button>
+  <img id="lightboxImg" src="" alt="نمایش بزرگ عکس نمونه‌کار" />
+</div>
 
 <section id="calc">
   <div class="container">
@@ -442,6 +476,16 @@
     const body = `سلام دوروین اراک%0Aنام: ${encodeURIComponent(name)}%0Aتماس: ${encodeURIComponent(phone)}%0Aپیام: ${encodeURIComponent(text)}`;
     window.open(`https://t.me/sina00126y?text=${body}`, '_blank');
   }
+
+  function openLightbox(src) {
+    document.getElementById('lightboxImg').src = src;
+    document.getElementById('lightbox').classList.add('open');
+  }
+  function closeLightbox(e) {
+    if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+  }
 </script>
 </body>
-          </html>
+  </html>
