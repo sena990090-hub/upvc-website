@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sena990090-hub.github.io/upvc-website/sitemap.xml
