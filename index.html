@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>درب و پنجره دوجداره UPVC | نمونه‌کار و استعلام قیمت آنی</title>
-  <meta name="description" content="طراحی، ساخت و نصب حرفه‌ای درب و پنجره دوجداره UPVC با شیشه Low-E و عایق صدا. مشاهده نمونه‌کارها و استعلام قیمت آنی." />
+  <title>دوروین | درب و پنجره دوجداره UPVC — نمونه‌کار و استعلام قیمت آنی</title>
+  <meta name="description" content="دوروین (Doorwin) — طراحی، ساخت و نصب حرفه‌ای درب و پنجره دوجداره UPVC با شیشه Low-E و عایق صدا. نمونه‌کارها و استعلام قیمت آنی. تماس: ۰۹۱۸۹۵۹۵۴۲۲" />
+  <meta name="keywords" content="دوروین, درب و پنجره UPVC, پنجره دوجداره, قیمت پنجره UPVC, نصب پنجره, درودگر" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" />
   <style>
     :root {
@@ -125,7 +126,7 @@
     }
     .field { margin-bottom: 16px; }
     .field label { display: block; font-size: 0.88rem; color: var(--muted); margin-bottom: 6px; }
-    .field input, .field select {
+    .field input, .field select, .field textarea {
       width: 100%; padding: 12px 14px; border-radius: 12px;
       background: #0f172a; color: #fff; border: 1px solid var(--border);
       font-family: inherit; font-size: 0.95rem;
@@ -138,6 +139,26 @@
     .price-tag { font-size: 1.7rem; font-weight: 800; color: var(--accent); margin: 8px 0; }
     .breakdown { font-size: 0.88rem; color: var(--muted); line-height: 2; }
 
+    /* پیام سریع */
+    .contact-box {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 24px;
+    }
+    .contact-info p { color: var(--muted); margin-bottom: 10px; }
+    .contact-info a { color: var(--accent); font-weight: 700; }
+
+    /* دکمه شناور تلگرام */
+    .float-tg {
+      position: fixed; left: 18px; bottom: 18px; z-index: 60;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: #229ED9; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; box-shadow: 0 10px 25px rgba(34,158,217,.45);
+      transition: transform .2s;
+    }
+    .float-tg:hover { transform: scale(1.08); }
+
     /* انیمیشن اسکرول */
     .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
     .reveal.visible { opacity: 1; transform: translateY(0); }
@@ -149,7 +170,7 @@
     }
     @media (max-width: 820px) {
       .nav-links { display: none; }
-      .calc-box { grid-template-columns: 1fr; }
+      .calc-box, .contact-box { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -157,12 +178,13 @@
 
 <header>
   <div class="container nav">
-    <div class="logo">UPVC <span>پنجره و درب</span></div>
+    <div class="logo">دوروین <span>Doorwin</span></div>
     <nav class="nav-links">
       <a href="#features">مزایا</a>
       <a href="#portfolio">نمونه‌کارها</a>
       <a href="#calc">استعلام قیمت</a>
       <a href="#faq">اطلاعات فنی</a>
+      <a href="#contact">تماس</a>
     </nav>
     <a class="btn btn-primary" href="#calc">استعلام قیمت</a>
   </div>
@@ -170,7 +192,7 @@
 
 <section class="hero">
   <div class="container">
-    <div class="hero-badge">ضمانت کیفیت + نصب حرفه‌ای</div>
+    <div class="hero-badge">دوروین | ضمانت کیفیت + نصب حرفه‌ای</div>
     <h1>درب و پنجره دوجداره <span>UPVC</span><br>زیبا، عایق و مقرون‌به‌صرفه</h1>
     <p>
       کاهش هزینه انرژی، عایق صوتی عالی و افزایش ارزش ملک شما با پروفیل‌های استاندارد و شیشه‌های دوجداره کم‌گاز. برای دیدن نمونه‌کارها و استعلام آنی قیمت همراه ما باشید.
@@ -178,7 +200,7 @@
     <div class="hero-actions">
       <a class="btn btn-primary" href="#calc">محاسبه قیمت آنی</a>
       <a class="btn btn-outline" href="#portfolio">مشاهده نمونه‌کارها</a>
-      <a class="btn btn-outline" href="https://t.me/YOUR_TELEGRAM_ID" target="_blank">پیام در تلگرام</a>
+      <a class="btn btn-outline" href="https://t.me/sina00126y" target="_blank">پیام در تلگرام</a>
     </div>
   </div>
 </section>
@@ -206,8 +228,8 @@
 
 <section id="portfolio">
   <div class="container">
-    <h2 class="section-title reveal">نمونه‌کارها</h2>
-    <p class="section-sub reveal">به‌زودی عکس پروژه‌های واقعی خودتان را در این بخش قرار می‌دهیم.</p>
+    <h2 class="section-title reveal">نمونه‌کارهای دوروین</h2>
+    <p class="section-sub reveal">به‌زودی عکس پروژه‌های واقعی در این بخش قرار می‌گیرد.</p>
     <div class="portfolio-grid">
       <div class="work-card reveal">
         <div class="work-thumb">عکس پروژه ۱ (ویلا / آپارتمان)</div>
@@ -288,7 +310,7 @@
           <div class="price-tag" id="totalPrice">۰ تومان</div>
           <div class="breakdown" id="breakdown"></div>
         </div>
-        <a id="tgBtn" class="btn btn-primary" href="#" target="_blank" style="margin-top:18px;">
+        <a id="tgBtn" class="btn btn-primary" href="https://t.me/sina00126y" target="_blank" style="margin-top:18px;">
           ارسال استعلام در تلگرام
         </a>
       </div>
@@ -316,18 +338,49 @@
   </div>
 </section>
 
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title reveal">تماس با دوروین</h2>
+    <p class="section-sub reveal">پیام خود را بنویسید تا مستقیم در تلگرام برای ما ارسال شود، یا تلفنی تماس بگیرید.</p>
+
+    <div class="contact-box reveal">
+      <div class="contact-info">
+        <p>📞 تماس مستقیم: <a href="tel:09189595422">۰۹۱۸۹۵۹۵۴۲۲</a> (آقای درودگر)</p>
+        <p>✈️ تلگرام: <a href="https://t.me/sina00126y" target="_blank">@sina00126y</a></p>
+        <p>🏷️ برند: دوروین (Doorwin)</p>
+        <p style="margin-top:16px;">برای استعلام دقیق‌تر، ابعاد و نوع پنجره را بفرستید.</p>
+      </div>
+      <div>
+        <div class="field">
+          <label>نام شما</label>
+          <input type="text" id="msgName" placeholder="مثلاً علی رضایی" />
+        </div>
+        <div class="field">
+          <label>شماره تماس شما</label>
+          <input type="tel" id="msgPhone" placeholder="۰۹۱۲..." />
+        </div>
+        <div class="field">
+          <label>پیام / ابعاد و توضیحات</label>
+          <textarea id="msgText" rows="4" placeholder="مثلاً پنجره ۱۲۰×۱۵۰ سفید دوجداره..."></textarea>
+        </div>
+        <button class="btn btn-primary" style="width:100%;" onclick="sendToTelegram()">ارسال پیام در تلگرام</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="container">
-    <p>© <span id="year"></span> مغازه درب و پنجره UPVC — تمامی حقوق محفوظ است.</p>
-    <p style="margin-top:8px;">آدرس: [آدرس مغازه شما] • تلفن: [شماره تماس شما]</p>
+    <p>© <span id="year"></span> دوروین (Doorwin) — تمامی حقوق محفوظ است.</p>
+    <p style="margin-top:8px;">مدیریت: آقای درودگر • تلفن: ۰۹۱۸۹۵۹۵۴۲۲</p>
   </div>
 </footer>
 
+<a class="float-tg" href="https://t.me/sina00126y" target="_blank" title="پیام در تلگرام">✈️</a>
+
 <script>
-  // سال جاری
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // انیمیشن اسکرول
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (e.isIntersecting) e.target.classList.add('visible');
@@ -335,12 +388,11 @@
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-  // ماشین‌حساب قیمت
   const fmt = n => n.toLocaleString('fa-IR');
   function calc() {
     const w = +document.getElementById('width').value || 0;
     const h = +document.getElementById('height').value || 0;
-    const area = (w * h) / 10000; // متر مربع
+    const area = (w * h) / 10000;
     const typeFactor = +document.getElementById('type').value;
     const profileRate = +document.getElementById('profile').value;
     const glassExtra = +document.getElementById('glass').value;
@@ -357,14 +409,22 @@
       آپشن شیشه و رنگ: ${fmt(Math.round(extras))} تومان
     `;
 
-    const msg = `سلام، استعلام قیمت UPVC:%0Aابعاد: ${w}×${h} سانتی‌متر%0Aبرآورد محاسبه‌گر: ${fmt(total)} تومان`;
-    document.getElementById('tgBtn').href = `https://t.me/YOUR_TELEGRAM_ID?text=${msg}`;
+    const msg = `سلام دوروین، استعلام قیمت UPVC:%0Aابعاد: ${w}×${h} سانتی‌متر%0Aبرآورد محاسبه‌گر: ${fmt(total)} تومان`;
+    document.getElementById('tgBtn').href = `https://t.me/sina00126y?text=${msg}`;
   }
 
   document.querySelectorAll('#calc input, #calc select').forEach(el => {
     el.addEventListener('input', calc);
   });
   calc();
+
+  function sendToTelegram() {
+    const name = document.getElementById('msgName').value.trim();
+    const phone = document.getElementById('msgPhone').value.trim();
+    const text = document.getElementById('msgText').value.trim();
+    const body = `سلام دوروین%0Aنام: ${encodeURIComponent(name)}%0Aتماس: ${encodeURIComponent(phone)}%0Aپیام: ${encodeURIComponent(text)}`;
+    window.open(`https://t.me/sina00126y?text=${body}`, '_blank');
+  }
 </script>
 </body>
-        </html>
+</html>
