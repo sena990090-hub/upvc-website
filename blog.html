@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>وبلاگ دوروین اراک | راهنمای درب و پنجره دوجداره UPVC، شیشه فلوت و ریلگلایز</title>
+  <meta name="description" content="مقالات تخصصی دوروین (DOORWIN) در اراک: انتخاب پنجره UPVC برای اقلیم اراک، تفاوت شیشه فلوت درجه یک و Low-E و گاز آرگون، ریلگلایز و تعویض پنجره بدون تخریب، شرایط نقد و اقساط بدون سود." />
+  <meta name="keywords" content="وبلاگ دوروین, دوروین اراک, پنجره UPVC اراک, شیشه فلوت درجه یک, گاز آرگون, ریلگلایز پنجره, تعویض پنجره بدون تخریب, اقساط پنجره بدون سود, مشاوره پنجره اراک" />
+  <link rel="canonical" href="https://sena990090-hub.github.io/upvc-website/blog.html" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" />
+  <style>
+    :root {
+      --bg-a: #fff7ed;
+      --bg-b: #fef3c7;
+      --orb-1: #fb923c;
+      --orb-2: #38bdf8;
+      --orb-3: #f472b6;
+      --accent: #ea580c;
+      --accent-2: #0284c7;
+      --accent-soft: rgba(234, 88, 12, 0.14);
+      --text: #1c1917;
+      --muted: #57534e;
+      --surface: rgba(255, 255, 255, 0.74);
+      --surface-strong: rgba(255, 255, 255, 0.90);
+      --border: rgba(28, 25, 23, 0.10);
+      --shadow: 0 18px 50px rgba(28, 25, 23, 0.08);
+      --radius-xl: 28px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(160deg, var(--bg-a), var(--bg-b));
+      color: var(--text);
+      line-height: 1.85;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.4s ease;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, 92%); margin-inline: auto; }
+
+    .ambient { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
+    .ambient::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(circle at 82% 12%, var(--orb-1), transparent 42%),
+        radial-gradient(circle at 12% 38%, var(--orb-2), transparent 45%),
+        radial-gradient(circle at 75% 85%, var(--orb-3), transparent 45%);
+      opacity: 0.26;
+      filter: blur(30px);
+      transition: opacity 0.3s ease;
+    }
+
+    .scroll-progress {
+      position: fixed; top: 0; right: 0; height: 3px; width: 0%;
+      background: linear-gradient(90deg, var(--accent-2), var(--orb-1), var(--accent));
+      z-index: 120;
+      transition: width 0.1s linear;
+    }
+
+    header {
+      position: sticky; top: 0; z-index: 80;
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      transition: background 0.35s ease, border-color 0.35s ease;
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 58px; gap: 12px;
+    }
+    .logo { font-weight: 900; font-size: 1.08rem; color: var(--text); }
+    .logo span { color: var(--accent); font-weight: 700; }
+    .nav-links { display: flex; gap: 18px; font-size: 0.84rem; color: var(--muted); font-weight: 600; }
+    .nav-links a { transition: color .2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); }
+    .nav-cta {
+      background: var(--accent); color: #fff; padding: 8px 16px;
+      border-radius: 980px; font-size: 0.82rem; font-weight: 700;
+      box-shadow: 0 8px 20px var(--accent-soft);
+    }
+
+    .btn-pill {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 980px; font-weight: 700; font-size: 0.92rem;
+      transition: transform .2s, background .3s, border-color .3s, color .3s;
+      cursor: pointer; border: none; font-family: inherit;
+    }
+    .btn-pill:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff; box-shadow: 0 12px 28px var(--accent-soft);
+    }
+    .btn-glass {
+      background: var(--surface-strong); color: var(--text);
+      border: 1px solid var(--border); backdrop-filter: blur(10px);
+    }
+    .btn-glass:hover { border-color: var(--accent); color: var(--accent); }
+
+    .blog-hero { padding: 70px 0 44px; text-align: center; }
+    .eyebrow {
+      display: inline-block; padding: 6px 16px; border-radius: 980px;
+      background: var(--surface-strong); border: 1px solid var(--border);
+      color: var(--accent); font-weight: 800; font-size: 0.85rem;
+      margin-bottom: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+    }
+    .blog-hero h1 {
+      font-size: clamp(2rem, 6vw, 3.6rem); font-weight: 900;
+      line-height: 1.25; letter-spacing: -0.8px; margin-bottom: 14px;
+    }
+    .blog-hero h1 .grad {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--orb-3));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .blog-hero p { color: var(--muted); max-width: 660px; margin: 0 auto 24px; font-size: 1.04rem; }
+    .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+
+    .toc-box {
+      background: var(--surface-strong); border: 1px solid var(--border);
+      border-radius: var(--radius-xl); padding: 24px 26px;
+      box-shadow: var(--shadow); backdrop-filter: blur(16px);
+      margin-bottom: 32px;
+    }
+    .toc-box h2 { font-size: 1.1rem; margin-bottom: 12px; }
+    .toc-list { list-style: none; display: grid; gap: 8px; }
+    .toc-list a {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--accent-2); font-weight: 700; font-size: 0.94rem;
+    }
+    .toc-list a:hover { color: var(--accent); }
+
+    .article-card {
+      background: var(--surface-strong); border: 1px solid var(--border);
+      border-radius: var(--radius-xl); padding: 30px;
+      box-shadow: var(--shadow); backdrop-filter: blur(16px);
+      margin-bottom: 28px;
+    }
+    .article-meta {
+      display: inline-block; font-size: 0.8rem; font-weight: 800;
+      color: var(--accent-2); margin-bottom: 8px;
+    }
+    .article-card h2 {
+      font-size: clamp(1.4rem, 3.5vw, 1.9rem); font-weight: 900;
+      line-height: 1.35; margin-bottom: 12px; color: var(--text);
+    }
+    .article-card p { color: var(--muted); margin-bottom: 14px; font-size: 0.98rem; }
+    .article-card h3 {
+      font-size: 1.12rem; font-weight: 800; margin: 22px 0 8px; color: var(--text);
+    }
+    .article-card ul { margin: 8px 20px 16px 0; color: var(--muted); }
+    .article-card li { margin-bottom: 8px; }
+    .highlight-box {
+      background: linear-gradient(135deg, var(--accent-soft), rgba(255,255,255,0.65));
+      border: 1px solid var(--accent);
+      border-radius: 18px; padding: 16px 18px; margin: 18px 0;
+      font-weight: 600; color: var(--text); font-size: 0.94rem;
+    }
+    .article-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+
+    .cta-banner {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff; border-radius: var(--radius-xl); padding: 30px;
+      box-shadow: 0 24px 60px var(--accent-soft);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+      margin: 12px 0 40px;
+    }
+    .cta-banner h3 { font-size: 1.4rem; font-weight: 900; margin-bottom: 6px; color: #fff; }
+    .cta-banner p { color: rgba(255,255,255,0.92); font-size: 0.95rem; margin: 0; }
+    .cta-banner .btn-white {
+      background: #fff; color: var(--accent); font-weight: 800;
+    }
+
+    .float-tg {
+      position: fixed; left: 18px; bottom: 18px; z-index: 90;
+      width: 54px; height: 54px; border-radius: 50%;
+      background: #229ED9; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; box-shadow: 0 12px 30px rgba(34,158,217,0.45);
+      transition: transform .2s;
+    }
+    .float-tg:hover { transform: scale(1.08); }
+
+    .reveal {
+      opacity: 0; transform: translateY(22px);
+      transition: opacity .7s cubic-bezier(.2,.8,.2,1), transform .7s cubic-bezier(.2,.8,.2,1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    footer {
+      padding: 36px 0; border-top: 1px solid var(--border);
+      background: var(--surface); backdrop-filter: blur(12px);
+      color: var(--muted); font-size: 0.85rem;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 14px; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 820px) {
+      .nav-links { display: none; }
+      .article-card { padding: 22px; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "وبلاگ دوروین اراک",
+    "url": "https://sena990090-hub.github.io/upvc-website/blog.html",
+    "inLanguage": "fa-IR",
+    "publisher": {
+      "@type": "Organization",
+      "name": "دوروین (DOORWIN)",
+      "telephone": "+989189595422",
+      "url": "https://sena990090-hub.github.io/upvc-website/"
+    },
+    "blogPost": [
+      {
+        "@type": "BlogPosting",
+        "headline": "راهنمای انتخاب پنجره دوجداره UPVC برای اقلیم اراک",
+        "description": "چرا UPVC و شیشه دوجداره برای زمستان سرد و تابستان گرم اراک بهترین انتخاب است؟",
+        "author": { "@type": "Person", "name": "آقای درودگر" },
+        "publisher": { "@type": "Organization", "name": "دوروین (DOORWIN)" }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "تفاوت شیشه فلوت درجه یک، Low-E و گاز آرگون",
+        "description": "بررسی نقش شیشه فلوت، پوشش Low-E و گاز آرگون در عایق صدا و حرارت پنجره UPVC",
+        "author": { "@type": "Person", "name": "آقای درودگر" },
+        "publisher": { "@type": "Organization", "name": "دوروین (DOORWIN)" }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "ریلگلایز یا تعویض پنجره قدیمی بدون تخریب؟",
+        "description": "مقایسه ریلگلایز، تعویض یراق و نصب پنجره جدید بدون تخریب در ساختمان‌های اراک",
+        "author": { "@type": "Person", "name": "آقای درودگر" },
+        "publisher": { "@type": "Organization", "name": "دوروین (DOORWIN)" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<div class="ambient"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header>
+  <div class="container nav">
+    <a href="./" class="logo">دوروین <span>DOORWIN</span></a>
+    <nav class="nav-links">
+      <a href="./">صفحه اصلی</a>
+      <a href="./#services">خدمات</a>
+      <a href="./#gallery">نمونه‌کارها</a>
+      <a href="./#config">استعلام قیمت</a>
+      <a href="upvc-arak.html">UPVC اراک</a>
+      <a href="blog.html" class="active">وبلاگ</a>
+      <a href="./#contact">تماس</a>
+    </nav>
+    <a href="./#config" class="nav-cta">استعلام قیمت</a>
+  </div>
+</header>
+
+<section class="blog-hero">
+  <div class="container">
+    <div class="eyebrow">وبلاگ تخصصی دوروین | اراک</div>
+    <h1>راهنمای هوشمندانه برای <span class="grad">پنجره و درب UPVC</span></h1>
+    <p>
+      هر آنچه پیش از انتخاب، تعویض یا ریلگلایز پنجره‌های ساختمان در اراک باید بدانید؛ از اقلیم سرد و خشک اراک تا شیشه فلوت درجه یک، گاز آرگون و شرایط نقد و اقساط بدون سود.
+    </p>
+    <div class="hero-actions">
+      <a href="#article-1" class="btn-pill btn-primary">شروع مطالعه</a>
+      <a href="./#config" class="btn-pill btn-glass">محاسبه قیمت آنی</a>
+      <a href="https://t.me/sina00126y" target="_blank" class="btn-pill btn-glass">پیام در تلگرام</a>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+  <div class="toc-box reveal">
+    <h2>فهرست مقالات</h2>
+    <ul class="toc-list">
+      <li><a href="#article-1">۱. راهنمای انتخاب پنجره دوجداره UPVC برای اقلیم اراک</a></li>
+      <li><a href="#article-2">۲. تفاوت شیشه فلوت درجه یک، Low-E و گاز آرگون</a></li>
+      <li><a href="#article-3">۳. ریلگلایز یا تعویض پنجره قدیمی بدون تخریب؟</a></li>
+      <li><a href="#article-4">۴. نقد و اقساط بدون سود و مزایای خرید گروهی ساختمان</a></li>
+    </ul>
+  </div>
+
+  <!-- مقاله ۱ -->
+  <article id="article-1" class="article-card reveal">
+    <span class="article-meta">راهنمای خرید • اراک</span>
+    <h2>راهنمای انتخاب پنجره دوجداره UPVC برای اقلیم اراک</h2>
+    <p>
+      اراک زمستان‌های سرد و تابستان‌های گرم و خشک دارد. همین اختلاف دمای زیاد باعث می‌شود پنجره‌های قدیمی یا درزدار نتوانند جلوی هدررفت انرژی و ورود گردوغبار را بگیرند. انتخاب درست پروفیل UPVC و شیشه دوجداره، هم آسایش خانه را بالا می‌برد و هم هزینه گرمایش و سرمایش را کاهش می‌دهد.
+    </p>
+    <h3>چه مشخصاتی برای اراک مهم‌تر است؟</h3>
+    <ul>
+      <li><strong>عایق حرارتی:</strong> استفاده از شیشه دوجداره با فاصله هوایی مناسب یا گاز آرگون برای زمستان‌های سرد.</li>
+      <li><strong>عایق صدا و گردوغبار:</strong> درزگیرهای استاندارد چندلایه و یراق‌آلات تنظیم‌پذیر.</li>
+      <li><strong>مقاومت به آفتاب و خشکی:</strong> پروفیل UPVC در برابر تغییر رنگ و ترک‌خوردگی مقاوم است.</li>
+      <li><strong>نوع بازشو:</strong> بازشو لولایی/کشویی برای تهویه، و درب بالکن برای نورگیری بیشتر.</li>
+    </ul>
+    <div class="highlight-box">
+      💡 توصیه دوروین: قبل از سفارش، بازدید و اندازه‌گیری دقیق در محل انجام می‌شود تا پنجره متناسب با نورگیری و جهت ساختمان انتخاب شود.
+    </div>
+    <div class="article-actions">
+      <a href="./#config" class="btn-pill btn-primary">برآورد قیمت پنجره</a>
+      <a href="tel:09189595422" class="btn-pill btn-glass">تماس با درودگر: ۰۹۱۸۹۵۹۵۴۲۲</a>
+    </div>
+  </article>
+
+  <!-- مقاله ۲ -->
+  <article id="article-2" class="article-card reveal">
+    <span class="article-meta">دانش فنی</span>
+    <h2>تفاوت شیشه فلوت درجه یک، Low-E و گاز آرگون</h2>
+    <p>
+      خیلی از مشتریان فقط به «پروفیل» توجه می‌کنند، در حالی که بخش زیادی از عایق حرارتی و صوتی پنجره به شیشه و فضای بین دو لایه بستگی دارد.
+    </p>
+    <h3>۱) شیشه فلوت درجه یک</h3>
+    <p>
+      شیشه فلوت خالص و یکدست، شفافیت بالا و اعوجاج تصویری کمتری دارد. در دوروین از شیشه فلوت درجه یک استفاده می‌شود تا علاوه بر زیبایی نما، دوام و پایداری پنجره در برابر تغییرات دما تضمین شود.
+    </p>
+    <h3>۲) پوشش Low-E</h3>
+    <p>
+      لایه Low-E مانند یک فیلتر نامرئی عمل می‌کند: در تابستان گرمای خورشید را دفع می‌کند و در زمستان مانع خروج گرمای داخل می‌شود. این آپشن برای اتاق‌هایی که آفتاب مستقیم زیاد می‌گیرند بسیار مفید است.
+    </p>
+    <h3>۳) گاز آرگون</h3>
+    <p>
+      گاز آرگون بین دو شیشه تزریق می‌شود تا انتقال حرارت کمتر شود و عایق صوتی بهتر گردد. در دوروین ضمانت گاز آرگون روی شیشه‌های دوجداره ارائه می‌شود.
+    </p>
+    <div class="article-actions">
+      <a href="https://t.me/sina00126y" target="_blank" class="btn-pill btn-primary">پرسش درباره شیشه در تلگرام</a>
+    </div>
+  </article>
+
+  <!-- مقاله ۳ -->
+  <article id="article-3" class="article-card reveal">
+    <span class="article-meta">نصب و اجرا</span>
+    <h2>ریلگلایز یا تعویض پنجره قدیمی بدون تخریب؟</h2>
+    <p>
+      یکی از سوالات پرتکرار مشتریان در اراک این است: «آیا باید پنجره قدیمی را کامل خراب کنیم یا می‌شود بدون تخریب تعویض کرد؟» پاسخ به وضعیت قاب، ریل، یراق و شیشه بستگی دارد.
+    </p>
+    <h3>ریلگلایز چیست و چه زمانی مناسب است؟</h3>
+    <p>
+      در ریلگلایز، مسیر و ریل پنجره‌های کشویی بازسازی و لنگه‌ها/یراق‌ها تنظیم یا تعویض می‌شود تا پنجره دوباره نرم و آب‌بند شود. این روش برای ساختمان‌هایی که قاب سالم دارند اقتصادی‌تر است و سرعت اجرای بالایی دارد.
+    </p>
+    <h3>تعویض بدون تخریب</h3>
+    <p>
+      در بسیاری از ساختمان‌های مسکونی، پنجره UPVC جدید را می‌توان با حداقل تخریب و بدون آسیب به سنگ، گچ‌کاری و نمای داخلی نصب کرد. این روش برای واحدهای سکونت‌پذیر که نمی‌خواهند درگیر بازسازی کامل شوند، ایده‌آل است.
+    </p>
+    <div class="highlight-box">
+      🔧 خدمات مرتبط دوروین: ریلگلایز، تعویض و تعمیر یراق‌آلات، نصب توری ثابت/کشویی/پلیسه‌ای و تعویض پنجره قدیمی.
+    </div>
+    <div class="article-actions">
+      <a href="./#services" class="btn-pill btn-primary">مشاهده خدمات کامل</a>
+      <a href="./#contact" class="btn-pill btn-glass">درخواست بازدید رایگان</a>
+    </div>
+  </article>
+
+  <!-- مقاله ۴ -->
+  <article id="article-4" class="article-card reveal">
+    <span class="article-meta">شرایط خرید</span>
+    <h2>نقد و اقساط بدون سود و مزایای خرید گروهی ساختمان</h2>
+    <p>
+      تعویض پنجره یک سرمایه‌گذاری میان‌مدت برای آسایش و کاهش هزینه انرژی است. به همین دلیل دوروین شرایط پرداخت منعطفی در نظر گرفته تا اجرای پروژه متناسب با بودجه شما انجام شود.
+    </p>
+    <ul>
+      <li><strong>امکان پرداخت توافقی:</strong> هماهنگی مرحله‌ای متناسب با پیشرفت سفارش.</li>
+      <li><strong>پیش‌پرداخت و چک بدون سود:</strong> تسهیل پرداخت برای پروژه‌های مسکونی و اداری.</li>
+      <li><strong>اقساط بلندمدت بدون سود:</strong> امکان اجرای کامل پروژه بدون فشار مالی ناگهانی.</li>
+      <li><strong>پیشنهاد ویژه خرید گروهی:</strong> اگر چند واحد یک ساختمان قصد تعویض پنجره دارند، با هماهنگی سفارش‌ها از کاهش هزینه‌های اجرایی بهره‌مند می‌شوند.</li>
+    </ul>
+    <p>
+      اصل ما ساده است: <strong>کیفیت مناسب، قیمت اقتصادی و شفافیت در هزینه‌ها</strong>.
+    </p>
+    <div class="article-actions">
+      <a href="./#config" class="btn-pill btn-primary">محاسبه آنی قیمت</a>
+      <a href="https://t.me/sina00126y" target="_blank" class="btn-pill btn-glass">مشاوره در تلگرام</a>
+    </div>
+  </article>
+
+  <div class="cta-banner reveal">
+    <div>
+      <h3>آماده‌ای پنجره‌هایت را هوشمندانه انتخاب کنی؟</h3>
+      <p>مشاوره و اندازه‌گیری در اراک رایگان است؛ ابعادت را بفرست تا برآورد دقیق‌تری بگیری.</p>
+    </div>
+    <a href="tel:09189595422" class="btn-pill btn-white">تماس: ۰۹۱۸۹۵۹۵۴۲۲</a>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="./">صفحه اصلی</a>
+      <a href="./#services">خدمات</a>
+      <a href="./#gallery">نمونه‌کارها</a>
+      <a href="./#config">استعلام قیمت</a>
+      <a href="upvc-arak.html">درب و پنجره UPVC اراک</a>
+      <a href="blog.html">وبلاگ</a>
+      <a href="./#contact">تماس</a>
+    </div>
+    <p>© <span id="year"></span> دوروین (DOORWIN) در اراک — آقای درودگر • ۰۹۱۸۹۵۹۵۴۲۲</p>
+    <p style="margin-top:6px;">اراک، خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر • شنبه تا پنجشنبه ۹ تا ۲۰</p>
+  </div>
+</footer>
+
+<a class="float-tg" href="https://t.me/sina00126y" target="_blank" title="پیام در تلگرام">✈️</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  const palettes = [
+    { bgA: [255,247,237], bgB: [254,243,199], orb1: [251,146,60], orb2: [56,189,248], orb3: [244,114,182], accent: [234,88,12], accent2: [2,132,199], text: [28,25,23], muted: [87,83,78] },
+    { bgA: [236,254,255], bgB: [224,242,254], orb1: [6,182,212], orb2: [52,211,153], orb3: [129,140,248], accent: [8,145,178], accent2: [79,70,229], text: [15,23,42], muted: [71,85,105] },
+    { bgA: [255,251,235], bgB: [255,237,213], orb1: [245,158,11], orb2: [244,63,94], orb3: [139,92,246], accent: [217,119,6], accent2: [225,29,72], text: [41,37,36], muted: [87,83,78] },
+    { bgA: [240,253,244], bgB: [237,233,254], orb1: [16,185,129], orb2: [99,102,241], orb3: [14,165,233], accent: [79,70,229], accent2: [5,150,105], text: [17,24,39], muted: [75,85,99] },
+    { bgA: [255,241,242], bgB: [224,231,255], orb1: [251,113,133], orb2: [96,165,250], orb3: [251,191,36], accent: [225,29,72], accent2: [37,99,235], text: [30,27,75], muted: [71,85,105] }
+  ];
+
+  const lerp = (a, b, t) => Math.round(a + (b - a) * t);
+  const lerpArr = (a, b, t) => a.map((v, i) => lerp(v, b[i], t));
+  const rgb = c => `rgb(${c[0]}, ${c[1]}, ${c[2]})`;
+  const rgba = (c, a) => `rgba(${c[0]}, ${c[1]}, ${c[2]}, ${a})`;
+
+  function mixPalettes(p1, p2, t) {
+    return {
+      bgA: rgb(lerpArr(p1.bgA, p2.bgA, t)),
+      bgB: rgb(lerpArr(p1.bgB, p2.bgB, t)),
+      orb1: rgb(lerpArr(p1.orb1, p2.orb1, t)),
+      orb2: rgb(lerpArr(p1.orb2, p2.orb2, t)),
+      orb3: rgb(lerpArr(p1.orb3, p2.orb3, t)),
+      accent: rgb(lerpArr(p1.accent, p2.accent, t)),
+      accent2: rgb(lerpArr(p1.accent2, p2.accent2, t)),
+      text: rgb(lerpArr(p1.text, p2.text, t)),
+      muted: rgb(lerpArr(p1.muted, p2.muted, t)),
+      soft: rgba(lerpArr(p1.accent, p2.accent, t), 0.16)
+    };
+  }
+
+  function applyPalette(p) {
+    const root = document.documentElement.style;
+    root.setProperty('--bg-a', p.bgA);
+    root.setProperty('--bg-b', p.bgB);
+    root.setProperty('--orb-1', p.orb1);
+    root.setProperty('--orb-2', p.orb2);
+    root.setProperty('--orb-3', p.orb3);
+    root.setProperty('--accent', p.accent);
+    root.setProperty('--accent-2', p.accent2);
+    root.setProperty('--accent-soft', p.soft);
+    root.setProperty('--text', p.text);
+    root.setProperty('--muted', p.muted);
+  }
+
+  let ticking = false;
+  function updateScrollTheme() {
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+    document.getElementById('scrollProgress').style.width = (progress * 100) + '%';
+
+    const scaled = progress * (palettes.length - 1);
+    const idx = Math.min(palettes.length - 2, Math.floor(scaled));
+    const frac = scaled - idx;
+    applyPalette(mixPalettes(palettes[idx], palettes[idx + 1], frac));
+    ticking = false;
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      requestAnimationFrame(updateScrollTheme);
+      ticking = true;
+    }
+  }, { passive: true });
+  window.addEventListener('resize', updateScrollTheme);
+  updateScrollTheme();
+</script>
+</body>
+        </html>
