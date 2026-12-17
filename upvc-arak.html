@@ -3,51 +3,143 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="lCwL7jzz3exbAq4B2oP_sRVLM0OMXhXoSTvlIozjdLA" />
   <title>درب و پنجره دوجداره UPVC در اراک | قیمت، نصب و نمونه‌کار — دوروین</title>
-  <meta name="description" content="دوروین در اراک، خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر: ساخت و نصب درب و پنجره دوجداره UPVC با پروفیل استاندارد و شیشه Low-E. استعلام قیمت آنی. تماس: ۰۹۱۸۹۵۹۵۴۲۲" />
-  <meta name="keywords" content="درب و پنجره دوجداره اراک, پنجره UPVC اراک, قیمت پنجره دوجداره اراک, نصب پنجره اراک, دوروین اراک, درب UPVC اراک, خیابان میرزای شیرازی اراک" />
+  <meta name="description" content="دوروین (DOORWIN) در اراک، خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر: ساخت و نصب درب و پنجره دوجداره UPVC، ریلگلایز، توری پلیسه‌ای، تعویض بدون تخریب، شیشه فلوت با گاز آرگون و نقد و اقساط بدون سود. تماس: ۰۹۱۸۹۵۹۵۴۲۲" />
+  <meta name="keywords" content="درب و پنجره دوجداره اراک, پنجره UPVC اراک, قیمت پنجره دوجداره اراک, نصب پنجره اراک, دوروین اراک, DOORWIN, درب UPVC اراک, خیابان میرزای شیرازی اراک, ریلگلایز اراک" />
   <link rel="canonical" href="https://sena990090-hub.github.io/upvc-website/upvc-arak.html" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" />
   <style>
     :root {
-      --bg: #0b0f19; --bg-soft: #111827;
-      --card: rgba(255,255,255,0.05); --border: rgba(255,255,255,0.1);
-      --text: #f3f4f6; --muted: #9ca3af; --accent: #f59e0b; --radius: 18px;
+      --bg-a: #fff7ed;
+      --bg-b: #fef3c7;
+      --orb-1: #fb923c;
+      --orb-2: #38bdf8;
+      --orb-3: #f472b6;
+      --accent: #ea580c;
+      --accent-2: #0284c7;
+      --accent-soft: rgba(234, 88, 12, 0.14);
+      --text: #1c1917;
+      --muted: #57534e;
+      --surface: rgba(255, 255, 255, 0.74);
+      --surface-strong: rgba(255, 255, 255, 0.90);
+      --border: rgba(28, 25, 23, 0.10);
+      --shadow: 0 18px 50px rgba(28, 25, 23, 0.08);
+      --radius-xl: 28px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Vazirmatn', Tahoma, sans-serif; background: var(--bg); color: var(--text); line-height: 1.9; overflow-x: hidden; }
+    body {
+      font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(160deg, var(--bg-a), var(--bg-b));
+      color: var(--text);
+      line-height: 1.85;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.4s ease;
+      min-height: 100vh;
+    }
     a { color: inherit; text-decoration: none; }
-    .container { width: min(900px, 92%); margin-inline: auto; }
-    header { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(14px); background: rgba(11,15,25,0.78); border-bottom: 1px solid var(--border); }
-    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 12px; }
-    .logo { font-weight: 800; font-size: 1.15rem; color: #fff; }
-    .logo span { color: var(--accent); }
-    .btn {
+    .container { width: min(1080px, 92%); margin-inline: auto; }
+
+    .ambient { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
+    .ambient::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(circle at 82% 12%, var(--orb-1), transparent 42%),
+        radial-gradient(circle at 12% 38%, var(--orb-2), transparent 45%),
+        radial-gradient(circle at 75% 85%, var(--orb-3), transparent 45%);
+      opacity: 0.26;
+      filter: blur(30px);
+      transition: opacity 0.3s ease;
+    }
+    .scroll-progress {
+      position: fixed; top: 0; right: 0; height: 3px; width: 0%;
+      background: linear-gradient(90deg, var(--accent-2), var(--orb-1), var(--accent));
+      z-index: 120; transition: width 0.1s linear;
+    }
+
+    header {
+      position: sticky; top: 0; z-index: 80;
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 58px; gap: 12px; }
+    .logo { font-weight: 900; font-size: 1.08rem; letter-spacing: -0.3px; color: var(--text); }
+    .logo span { color: var(--accent); font-weight: 700; }
+    .nav-links { display: flex; gap: 18px; font-size: 0.83rem; color: var(--muted); font-weight: 600; }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); }
+    .nav-cta {
+      background: var(--accent); color: #fff; padding: 8px 16px;
+      border-radius: 980px; font-size: 0.82rem; font-weight: 700;
+      box-shadow: 0 8px 20px var(--accent-soft);
+    }
+
+    .btn-pill {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 20px; border-radius: 999px; font-weight: 700; font-size: 0.92rem;
-      transition: transform .2s; cursor: pointer; border: none;
+      padding: 11px 20px; border-radius: 980px; font-weight: 700; font-size: 0.9rem;
+      transition: transform .2s, background .3s, border-color .3s, color .3s;
+      cursor: pointer; border: none; font-family: inherit;
     }
-    .btn:hover { transform: translateY(-2px); }
-    .btn-primary { background: linear-gradient(135deg,#f59e0b,#d97706); color: #111; }
-    .btn-outline { background: transparent; color: #fff; border: 1px solid var(--border); }
-    main { padding: 60px 0 80px; }
-    h1 { font-size: clamp(1.7rem, 4.5vw, 2.6rem); line-height: 1.4; margin-bottom: 18px; }
-    h1 span { color: var(--accent); }
-    h2 { font-size: 1.35rem; margin: 36px 0 12px; color: #fff; }
-    p { color: var(--muted); margin-bottom: 14px; }
-    ul { margin: 10px 22px 20px 0; color: var(--muted); }
+    .btn-pill:hover { transform: translateY(-2px); }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; box-shadow: 0 12px 28px var(--accent-soft); }
+    .btn-glass { background: var(--surface-strong); color: var(--text); border: 1px solid var(--border); backdrop-filter: blur(10px); }
+    .btn-glass:hover { border-color: var(--accent); color: var(--accent); }
+
+    main { padding: 64px 0 76px; }
+    .eyebrow {
+      display: inline-block; padding: 6px 16px; border-radius: 980px;
+      background: var(--surface-strong); border: 1px solid var(--border);
+      color: var(--accent); font-weight: 800; font-size: 0.84rem; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(1.9rem, 5vw, 3.2rem); font-weight: 900; line-height: 1.25; margin-bottom: 16px; }
+    h1 span {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--orb-3));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    h2 { font-size: clamp(1.35rem, 3.2vw, 1.9rem); font-weight: 900; margin: 38px 0 12px; color: var(--text); }
+    p { color: var(--muted); margin-bottom: 14px; font-size: 0.98rem; }
+    ul { margin: 8px 20px 18px 0; color: var(--muted); font-size: 0.95rem; }
     li { margin-bottom: 8px; }
-    .box { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; margin: 22px 0; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
-    .float-tg {
-      position: fixed; left: 18px; bottom: 18px; z-index: 60; width: 56px; height: 56px;
-      border-radius: 50%; background: #229ED9; color: #fff;
-      display: flex; align-items: center; justify-content: center; font-size: 1.5rem;
-      box-shadow: 0 10px 25px rgba(34,158,217,.45);
+
+    .glass-box {
+      background: var(--surface-strong); border: 1px solid var(--border);
+      border-radius: var(--radius-xl); padding: 26px; margin: 22px 0;
+      box-shadow: var(--shadow); backdrop-filter: blur(16px);
     }
-    footer { padding: 36px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; text-align: center; }
+    .info-highlight {
+      background: linear-gradient(135deg, var(--surface-strong), var(--surface));
+      border: 1.5px solid var(--accent);
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+
+    .float-tg {
+      position: fixed; left: 18px; bottom: 18px; z-index: 90;
+      width: 54px; height: 54px; border-radius: 50%;
+      background: #229ED9; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; box-shadow: 0 12px 30px rgba(34,158,217,0.45);
+    }
+
+    footer {
+      padding: 36px 0; border-top: 1px solid var(--border);
+      background: var(--surface); backdrop-filter: blur(12px);
+      color: var(--muted); font-size: 0.85rem;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 14px; }
+    .footer-links a:hover { color: var(--accent); }
+
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .glass-box { padding: 20px; }
+    }
   </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -55,7 +147,7 @@
     "name": "ساخت و نصب درب و پنجره دوجداره UPVC در اراک",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "دوروین (Doorwin)",
+      "name": "دوروین (DOORWIN)",
       "telephone": "+989189595422",
       "areaServed": "اراک",
       "address": {
@@ -78,35 +170,48 @@
   </script>
 </head>
 <body>
+<div class="ambient"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
 
 <header>
   <div class="container nav">
-    <a href="./" class="logo">دوروین <span>Doorwin | اراک</span></a>
-    <a class="btn btn-primary" href="./#calc">استعلام قیمت</a>
+    <a href="./" class="logo">دوروین <span>DOORWIN</span></a>
+    <nav class="nav-links">
+      <a href="./#services">خدمات</a>
+      <a href="./#why">چرا دوروین؟</a>
+      <a href="./#gallery">نمونه‌کارها</a>
+      <a href="./#config">استعلام قیمت</a>
+      <a href="upvc-arak.html" class="active">UPVC اراک</a>
+      <a href="blog.html">وبلاگ</a>
+      <a href="./#contact">تماس</a>
+    </nav>
+    <a href="./#config" class="nav-cta">استعلام قیمت</a>
   </div>
 </header>
 
 <main class="container">
+  <div class="eyebrow">دوروین در اراک | خدمات تخصصی UPVC</div>
   <h1>درب و پنجره دوجداره <span>UPVC</span> در اراک</h1>
   <p>
-    اگر به دنبال پنجره‌ای هستید که هم نمای ساختمان را زیبا کند و هم در برابر سرما، گرما و صدای شهر عایق باشد، دوروین در اراک همراه شماست. ما اندازه‌گیری، ساخت و نصب حرفه‌ای درب و پنجره دوجداره UPVC را در اراک و حومه انجام می‌دهیم.
+    اگر به دنبال پنجره‌ای هستید که هم نمای ساختمان را زیبا کند و هم در برابر سرما، گرما، گردوغبار و صدای شهر عایق باشد، دوروین (DOORWIN) در اراک همراه شماست. ما اندازه‌گیری، ساخت و نصب حرفه‌ای درب و پنجره دوجداره UPVC را در اراک و شهرهای اطراف انجام می‌دهیم.
   </p>
 
-  <div class="box">
+  <div class="glass-box info-highlight reveal">
     <p style="margin-bottom:6px;">📍 <strong>آدرس مغازه:</strong> اراک، خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر</p>
     <p style="margin-bottom:6px;">🕒 <strong>ساعات کاری:</strong> شنبه تا پنجشنبه، ۹ تا ۲۰</p>
-    <p style="margin-bottom:0;">📞 <strong>تماس:</strong> <a href="tel:09189595422" style="color:var(--accent);font-weight:700;">۰۹۱۸۹۵۹۵۴۲۲</a> (آقای درودگر)</p>
+    <p style="margin-bottom:0;">📞 <strong>تماس مستقیم:</strong> <a href="tel:09189595422" style="color:var(--accent);font-weight:800;">۰۹۱۸۹۵۹۵۴۲۲</a> (آقای درودگر)</p>
   </div>
 
   <div class="actions">
-    <a class="btn btn-primary" href="./#calc">محاسبه قیمت آنی</a>
-    <a class="btn btn-outline" href="./#portfolio">مشاهده نمونه‌کارها</a>
-    <a class="btn btn-outline" href="tel:09189595422">تماس مستقیم</a>
+    <a href="./#config" class="btn-pill btn-primary">محاسبه قیمت آنی</a>
+    <a href="./#gallery" class="btn-pill btn-glass">مشاهده نمونه‌کارها</a>
+    <a href="blog.html" class="btn-pill btn-glass">وبلاگ آموزشی</a>
+    <a href="tel:09189595422" class="btn-pill btn-glass">تماس مستقیم</a>
   </div>
 
   <h2>چرا UPVC برای اقلیم اراک مناسب است؟</h2>
   <p>
-    اراک زمستان‌های سرد و تابستان‌های گرم و خشک دارد؛ همین موضوع باعث می‌شود اتلاف انرژی پنجره‌های قدیمی محسوس باشد. پروفیل‌های UPVC با شیشه دوجداره و درزگیرهای مناسب، تا حد زیادی جلوی هدررفت گرما و ورود گردوغبار و صدا را می‌گیرند.
+    اراک زمستان‌های سرد و تابستان‌های گرم و خشک دارد؛ همین موضوع باعث می‌شود اتلاف انرژی پنجره‌های قدیمی محسوس باشد. پروفیل‌های UPVC با شیشه دوجداره فلوت درجه یک، گاز آرگون و درزگیرهای مناسب، تا حد زیادی جلوی هدررفت گرما و ورود گردوغبار و صدا را می‌گیرند.
   </p>
   <ul>
     <li>عایق حرارتی مناسب برای زمستان‌های سرد اراک</li>
@@ -115,42 +220,55 @@
     <li>نگهداری آسان و شست‌وشوی ساده</li>
   </ul>
 
-  <div class="box">
+  <div class="glass-box reveal">
     <h2 style="margin-top:0;">خدمات دوروین در اراک</h2>
     <ul style="margin-bottom:0;">
-      <li>اندازه‌گیری دقیق در محل</li>
-      <li>ساخت سفارشی پنجره ثابت، بازشو و درب بالکن</li>
-      <li>اجرای شیشه دوجداره ساده، Low-E و آرگون‌دار</li>
-      <li>رنگ سفید، طرح چوب و مشکی/آنتراسیت</li>
-      <li>نصب تمیز و تحویل با نظافت کامل محل</li>
+      <li>انواع درب و پنجره دوجداره بازشو و کشویی UPVC</li>
+      <li>تعویض و نصب پنجره‌های قدیمی بدون تخریب</li>
+      <li>ریلگلایز درب و پنجره دوجداره</li>
+      <li>انواع توری ثابت، کشویی و پلیسه‌ای</li>
+      <li>تعمیر و تعویض یراق‌آلات</li>
+      <li>شیشه فلوت درجه یک با ضمانت گاز آرگون</li>
+      <li>نقد و اقساط بلندمدت بدون سود</li>
+      <li>پوشش اراک، شهرک‌ها و شهرهای اطراف</li>
     </ul>
   </div>
 
   <h2>استعلام قیمت پنجره UPVC در اراک</h2>
   <p>
-    قیمت نهایی به ابعاد پنجره، نوع بازشو، نوع پروفیل، شیشه و رنگ بستگی دارد. برای برآورد سریع، از ماشین‌حساب صفحه اصلی استفاده کنید یا ابعاد و توضیحات را در تلگرام برای ما بفرستید تا پیش‌فاکتور دقیق‌تر دریافت کنید.
+    قیمت نهایی به ابعاد پنجره، نوع بازشو، نوع پروفیل، شیشه و رنگ بستگی دارد. برای برآورد سریع، از ماشین‌حساب هوشمند صفحه اصلی استفاده کنید یا ابعاد و توضیحات را در تلگرام برای ما بفرستید تا پیش‌فاکتور دقیق‌تر دریافت کنید.
   </p>
   <div class="actions">
-    <a class="btn btn-primary" href="./#calc">رفتن به ماشین‌حساب قیمت</a>
-    <a class="btn btn-outline" href="https://t.me/sina00126y" target="_blank">پیام در تلگرام (@sina00126y)</a>
+    <a href="./#config" class="btn-pill btn-primary">رفتن به ماشین‌حساب قیمت</a>
+    <a href="https://t.me/sina00126y" target="_blank" class="btn-pill btn-glass">پیام در تلگرام (@sina00126y)</a>
   </div>
 
-  <h2>سوالات متداول</h2>
-  <div class="box">
-    <p><strong>آیا در اراک بازدید و اندازه‌گیری انجام می‌دهید؟</strong><br>بله، پس از هماهنگی تلفنی یا تلگرامی، بازدید و اندازه‌گیری در اراک انجام می‌شود.</p>
+  <h2>سوالات متداول مشتریان اراک</h2>
+  <div class="glass-box reveal">
+    <p><strong>آیا در اراک بازدید و اندازه‌گیری رایگان است؟</strong><br>بله، مشاوره و اندازه‌گیری در محل در اراک رایگان انجام می‌شود و پیشنهاد متناسب با بودجه شما ارائه می‌گردد.</p>
+    <p><strong>تعویض پنجره قدیمی نیاز به تخریب دیوار دارد؟</strong><br>خیر، با اندازه‌گیری دقیق و روش تعویض بدون تخریب، نصب تمیز انجام می‌شود.</p>
     <p><strong>آدرس مغازه کجاست؟</strong><br>اراک، خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر.</p>
     <p><strong>ساعات کاری چیست؟</strong><br>شنبه تا پنجشنبه از ساعت ۹ تا ۲۰.</p>
-    <p><strong>چطور سفارش ثبت کنم؟</strong><br>می‌توانید با شماره <a href="tel:09189595422" style="color:var(--accent);font-weight:700;">۰۹۱۸۹۵۹۵۴۲۲</a> تماس بگیرید یا در تلگرام <a href="https://t.me/sina00126y" target="_blank" style="color:var(--accent);font-weight:700;">@sina00126y</a> پیام دهید.</p>
+    <p style="margin-bottom:0;"><strong>امکان اقساط وجود دارد؟</strong><br>بله، نقد و اقساط بلندمدت بدون سود و پرداخت توافقی متناسب با سفارش امکان‌پذیر است.</p>
   </div>
 
-  <div class="actions">
-    <a class="btn btn-outline" href="./">بازگشت به صفحه اصلی دوروین</a>
+  <div class="actions" style="margin-top:28px;">
+    <a href="./" class="btn-pill btn-glass">بازگشت به صفحه اصلی دوروین</a>
+    <a href="blog.html" class="btn-pill btn-glass">مطالعه مقالات وبلاگ</a>
   </div>
 </main>
 
 <footer>
   <div class="container">
-    <p>© <span id="year"></span> دوروین (Doorwin) در اراک — آقای درودگر • ۰۹۱۸۹۵۹۵۴۲۲</p>
+    <div class="footer-links">
+      <a href="./">صفحه اصلی</a>
+      <a href="./#services">خدمات</a>
+      <a href="./#gallery">نمونه‌کارها</a>
+      <a href="./#config">استعلام قیمت</a>
+      <a href="blog.html">وبلاگ دوروین</a>
+      <a href="./#contact">تماس</a>
+    </div>
+    <p>© <span id="year"></span> دوروین (DOORWIN) در اراک — آقای درودگر • ۰۹۱۸۹۵۹۵۴۲۲</p>
     <p style="margin-top:6px;">اراک، خیابان میرزای شیرازی، نبش خیابان امام حسن، ۵۰۰ متر پایین‌تر از پل ابوذر • شنبه تا پنجشنبه ۹ تا ۲۰</p>
   </div>
 </footer>
@@ -159,6 +277,69 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  const palettes = [
+    { bgA:[255,247,237], bgB:[254,243,199], orb1:[251,146,60], orb2:[56,189,248], orb3:[244,114,182], accent:[234,88,12], accent2:[2,132,199], text:[28,25,23], muted:[87,83,78] },
+    { bgA:[236,254,255], bgB:[224,242,254], orb1:[6,182,212], orb2:[52,211,153], orb3:[129,140,248], accent:[8,145,178], accent2:[79,70,229], text:[15,23,42], muted:[71,85,105] },
+    { bgA:[255,251,235], bgB:[255,237,213], orb1:[245,158,11], orb2:[244,63,94], orb3:[139,92,246], accent:[217,119,6], accent2:[225,29,72], text:[41,37,36], muted:[87,83,78] },
+    { bgA:[255,241,242], bgB:[224,231,255], orb1:[251,113,133], orb2:[96,165,250], orb3:[251,191,36], accent:[225,29,72], accent2:[37,99,235], text:[30,27,75], muted:[71,85,105] },
+    { bgA:[240,253,244], bgB:[237,233,254], orb1:[16,185,129], orb2:[99,102,241], orb3:[14,165,233], accent:[79,70,229], accent2:[5,150,105], text:[17,24,39], muted:[75,85,99] }
+  ];
+
+  const lerp = (a,b,t) => Math.round(a + (b-a)*t);
+  const lerpArr = (a,b,t) => a.map((v,i) => lerp(v,b[i],t));
+  const rgb = c => `rgb(${c[0]}, ${c[1]}, ${c[2]})`;
+  const rgba = (c,a) => `rgba(${c[0]}, ${c[1]}, ${c[2]}, ${a})`;
+
+  function mix(p1,p2,t) {
+    return {
+      bgA: rgb(lerpArr(p1.bgA,p2.bgA,t)),
+      bgB: rgb(lerpArr(p1.bgB,p2.bgB,t)),
+      orb1: rgb(lerpArr(p1.orb1,p2.orb1,t)),
+      orb2: rgb(lerpArr(p1.orb2,p2.orb2,t)),
+      orb3: rgb(lerpArr(p1.orb3,p2.orb3,t)),
+      accent: rgb(lerpArr(p1.accent,p2.accent,t)),
+      accent2: rgb(lerpArr(p1.accent2,p2.accent2,t)),
+      text: rgb(lerpArr(p1.text,p2.text,t)),
+      muted: rgb(lerpArr(p1.muted,p2.muted,t)),
+      soft: rgba(lerpArr(p1.accent,p2.accent,t), 0.16)
+    };
+  }
+
+  function apply(p) {
+    const r = document.documentElement.style;
+    r.setProperty('--bg-a', p.bgA);
+    r.setProperty('--bg-b', p.bgB);
+    r.setProperty('--orb-1', p.orb1);
+    r.setProperty('--orb-2', p.orb2);
+    r.setProperty('--orb-3', p.orb3);
+    r.setProperty('--accent', p.accent);
+    r.setProperty('--accent-2', p.accent2);
+    r.setProperty('--accent-soft', p.soft);
+    r.setProperty('--text', p.text);
+    r.setProperty('--muted', p.muted);
+  }
+
+  let ticking = false;
+  function updateTheme() {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const prog = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    document.getElementById('scrollProgress').style.width = (prog * 100) + '%';
+    const scaled = prog * (palettes.length - 1);
+    const idx = Math.min(palettes.length - 2, Math.floor(scaled));
+    apply(mix(palettes[idx], palettes[idx+1], scaled - idx));
+    ticking = false;
+  }
+  window.addEventListener('scroll', () => {
+    if (!ticking) { requestAnimationFrame(updateTheme); ticking = true; }
+  }, { passive: true });
+  window.addEventListener('resize', updateTheme);
+  updateTheme();
 </script>
 </body>
 </html>
