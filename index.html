@@ -45,7 +45,6 @@
     img { display: block; max-width: 100%; }
     .container { width: min(1180px, 92%); margin-inline: auto; }
 
-    /* پس‌زمینه زنده با هاله‌های رنگی */
     .ambient { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
     .ambient::before {
       content: ""; position: absolute; inset: 0;
@@ -181,7 +180,6 @@
     }
     .section-sub { font-size: 1.02rem; color: var(--muted); max-width: 650px; margin-bottom: 38px; }
 
-    /* Bento چرا دوروین */
     .bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
     .bento-card {
       background: var(--surface);
@@ -199,7 +197,6 @@
     .bento-span-7 { grid-column: span 7; }
     .bento-span-5 { grid-column: span 5; }
     .bento-span-4 { grid-column: span 4; }
-    .bento-span-6 { grid-column: span 6; }
     .bento-glow {
       position: absolute; width: 230px; height: 230px; border-radius: 50%;
       filter: blur(65px); opacity: 0.32; pointer-events: none;
@@ -213,7 +210,6 @@
     }
     .big-number span { font-size: 1.05rem; color: var(--text); font-weight: 700; margin-inline-start: 8px; }
 
-    /* لیست خدمات و شرایط خرید */
     .services-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 22px; align-items: start; }
     .service-card {
       background: var(--surface-strong); border: 1px solid var(--border);
@@ -236,7 +232,6 @@
       box-shadow: 0 4px 10px rgba(22,163,74,0.25);
     }
 
-    /* پیشنهاد ویژه خرید گروهی */
     .special-offer {
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
       color: #fff; border-radius: var(--radius-xl); padding: 30px;
@@ -251,7 +246,6 @@
       border-radius: 14px; font-size: 0.88rem; font-weight: 700;
     }
 
-    /* گالری */
     .showcase-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
     .work-card {
       border-radius: var(--radius-xl); overflow: hidden;
@@ -288,7 +282,6 @@
     .arak-link-card h3 { font-size: 1.22rem; font-weight: 800; margin-bottom: 4px; }
     .arak-link-card p { color: var(--muted); font-size: 0.9rem; margin: 0; }
 
-    /* تنظیم‌کننده قیمت */
     .configurator { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 26px; align-items: start; }
     .config-panel {
       background: var(--surface-strong); border: 1px solid var(--border);
@@ -341,7 +334,6 @@
     .summary-card .btn-pill { width: 100%; background: #fff; color: var(--accent); font-weight: 800; }
     .summary-note { font-size: 0.75rem; color: rgba(255,255,255,0.85); margin-top: 10px; text-align: center; }
 
-    /* تماس */
     .contact-wrap { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 24px; }
     .contact-info-card, .contact-form-card {
       background: var(--surface-strong); border: 1px solid var(--border);
@@ -396,7 +388,7 @@
 
     @media (max-width: 900px) {
       .nav-links { display: none; }
-      .bento-span-7, .bento-span-5, .bento-span-4, .bento-span-6 { grid-column: span 12; }
+      .bento-span-7, .bento-span-5, .bento-span-4 { grid-column: span 12; }
       .services-grid, .configurator, .contact-wrap { grid-template-columns: 1fr; }
       .work-card.large, .work-card.small { grid-column: span 12; min-height: 300px; }
       .summary-card { position: static; }
@@ -466,6 +458,7 @@
       <a href="#gallery">نمونه‌کارها</a>
       <a href="#config">استعلام قیمت</a>
       <a href="upvc-arak.html">UPVC اراک</a>
+      <a href="blog.html">وبلاگ</a>
       <a href="#contact">تماس</a>
     </nav>
     <a href="#config" class="nav-cta">استعلام قیمت</a>
@@ -507,7 +500,6 @@
   </div>
 </div>
 
-<!-- چرا دوروین -->
 <section id="why">
   <div class="container">
     <div class="section-kicker">چرا DOORWIN؟</div>
@@ -546,7 +538,6 @@
   </div>
 </section>
 
-<!-- خدمات DOORWIN و شرایط خرید -->
 <section id="services" style="padding-top:20px;">
   <div class="container">
     <div class="section-kicker">خدمات و شرایط</div>
@@ -585,7 +576,6 @@
   </div>
 </section>
 
-<!-- پیشنهاد ویژه DOORWIN -->
 <section style="padding-top:10px;">
   <div class="container">
     <div class="special-offer reveal">
@@ -598,7 +588,6 @@
   </div>
 </section>
 
-<!-- نمونه‌کارها -->
 <section id="gallery" style="padding-top:24px;">
   <div class="container">
     <div class="section-kicker">نمونه‌کارهای واقعی</div>
@@ -637,6 +626,33 @@
         <p>اقلیم اراک، خدمات، سوالات متداول و راه‌های تماس</p>
       </div>
       <a href="upvc-arak.html" class="btn-pill btn-primary">مشاهده صفحه اراک</a>
+    </div>
+  </div>
+</section>
+
+<!-- پیش‌نمایش وبلاگ -->
+<section id="blog-preview" style="padding-top:24px;">
+  <div class="container">
+    <div class="section-kicker">وبلاگ دوروین</div>
+    <h2 class="section-title reveal">مقالات راهنمای پنجره UPVC</h2>
+    <p class="section-sub reveal">تجربه و دانش فنی دوروین درباره انتخاب، تعویض و عایق‌بندی پنجره در اراک.</p>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <h3>راهنمای انتخاب پنجره UPVC در اراک</h3>
+        <p style="color:var(--muted); margin-bottom:14px;">
+          چرا شیشه دوجداره و گاز آرگون برای اقلیم سرد و خشک اراک مناسب‌تر است؟
+        </p>
+        <a href="blog.html#article-1" class="btn-pill btn-primary">مطالعه مقاله</a>
+      </div>
+
+      <div class="service-card reveal">
+        <h3>شیشه فلوت، Low-E و ریلگلایز</h3>
+        <p style="color:var(--muted); margin-bottom:14px;">
+          تفاوت شیشه فلوت درجه یک با Low-E و اینکه ریلگلایز یا تعویض بدون تخریب کدام بهتر است؟
+        </p>
+        <a href="blog.html" class="btn-pill btn-glass">مشاهده همه مقالات</a>
+      </div>
     </div>
   </div>
 </section>
@@ -717,7 +733,6 @@
   </div>
 </section>
 
-<!-- تماس -->
 <section id="contact">
   <div class="container">
     <div class="section-kicker">حضوری یا آنلاین</div>
@@ -775,6 +790,7 @@
       <a href="#gallery">نمونه‌کارها</a>
       <a href="#config">استعلام قیمت</a>
       <a href="upvc-arak.html">درب و پنجره UPVC اراک</a>
+      <a href="blog.html">وبلاگ</a>
       <a href="#contact">تماس</a>
     </div>
     <p>© <span id="year"></span> دوروین (DOORWIN) در اراک — آقای درودگر • ۰۹۱۸۹۵۹۵۴۲۲</p>
@@ -787,7 +803,6 @@
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // انیمیشن ظهور
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (e.isIntersecting) e.target.classList.add('visible');
@@ -795,49 +810,18 @@
   }, { threshold: 0.1 });
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-  // پالت‌های رنگی متغیر با اسکرول
   const palettes = [
-    { // هیرو - آفتابی
-      bgA: [255, 247, 237], bgB: [254, 243, 199],
-      orb1: [251, 146, 60], orb2: [56, 189, 248], orb3: [244, 114, 182],
-      accent: [234, 88, 12], accent2: [2, 132, 199],
-      text: [28, 25, 23], muted: [87, 83, 78]
-    },
-    { // چرا دوروین - آبی یخی و زمردی
-      bgA: [236, 254, 255], bgB: [224, 242, 254],
-      orb1: [6, 182, 212], orb2: [52, 211, 153], orb3: [129, 140, 248],
-      accent: [8, 145, 178], accent2: [79, 70, 229],
-      text: [15, 23, 42], muted: [71, 85, 105]
-    },
-    { // خدمات و پیشنهاد - شامپاینی و مرجانی
-      bgA: [255, 251, 235], bgB: [255, 237, 213],
-      orb1: [245, 158, 11], orb2: [244, 63, 94], orb3: [139, 92, 246],
-      accent: [217, 119, 6], accent2: [225, 29, 72],
-      text: [41, 37, 36], muted: [87, 83, 78]
-    },
-    { // گالری - هلویی و آبی
-      bgA: [255, 241, 242], bgB: [224, 231, 255],
-      orb1: [251, 113, 133], orb2: [96, 165, 250], orb3: [251, 191, 36],
-      accent: [225, 29, 72], accent2: [37, 99, 235],
-      text: [30, 27, 75], muted: [71, 85, 105]
-    },
-    { // تنظیم‌کننده - نعنایی و کبالت
-      bgA: [240, 253, 244], bgB: [237, 233, 254],
-      orb1: [16, 185, 129], orb2: [99, 102, 241], orb3: [14, 165, 233],
-      accent: [79, 70, 229], accent2: [5, 150, 105],
-      text: [17, 24, 39], muted: [75, 85, 99]
-    },
-    { // تماس - غروب پرل
-      bgA: [255, 241, 242], bgB: [224, 231, 255],
-      orb1: [251, 113, 133], orb2: [96, 165, 250], orb3: [251, 191, 36],
-      accent: [225, 29, 72], accent2: [37, 99, 235],
-      text: [30, 27, 75], muted: [71, 85, 105]
-    }
+    { bgA: [255,247,237], bgB: [254,243,199], orb1: [251,146,60], orb2: [56,189,248], orb3: [244,114,182], accent: [234,88,12], accent2: [2,132,199], text: [28,25,23], muted: [87,83,78] },
+    { bgA: [236,254,255], bgB: [224,242,254], orb1: [6,182,212], orb2: [52,211,153], orb3: [129,140,248], accent: [8,145,178], accent2: [79,70,229], text: [15,23,42], muted: [71,85,105] },
+    { bgA: [255,251,235], bgB: [255,237,213], orb1: [245,158,11], orb2: [244,63,94], orb3: [139,92,246], accent: [217,119,6], accent2: [225,29,72], text: [41,37,36], muted: [87,83,78] },
+    { bgA: [255,241,242], bgB: [224,231,255], orb1: [251,113,133], orb2: [96,165,250], orb3: [251,191,36], accent: [225,29,72], accent2: [37,99,235], text: [30,27,75], muted: [71,85,105] },
+    { bgA: [240,253,244], bgB: [237,233,254], orb1: [16,185,129], orb2: [99,102,241], orb3: [14,165,233], accent: [79,70,229], accent2: [5,150,105], text: [17,24,39], muted: [75,85,99] },
+    { bgA: [255,241,242], bgB: [224,231,255], orb1: [251,113,133], orb2: [96,165,250], orb3: [251,191,36], accent: [225,29,72], accent2: [37,99,235], text: [30,27,75], muted: [71,85,105] }
   ];
 
   const lerp = (a, b, t) => Math.round(a + (b - a) * t);
   const lerpArr = (a, b, t) => a.map((v, i) => lerp(v, b[i], t));
-  const rgb = (c) => `rgb(${c[0]}, ${c[1]}, ${c[2]})`;
+  const rgb = c => `rgb(${c[0]}, ${c[1]}, ${c[2]})`;
   const rgba = (c, a) => `rgba(${c[0]}, ${c[1]}, ${c[2]}, ${a})`;
 
   function mixPalettes(p1, p2, t) {
@@ -891,7 +875,6 @@
   window.addEventListener('resize', updateScrollTheme);
   updateScrollTheme();
 
-  // ماشین‌حساب
   const state = { type: 1.2, profile: 3800000, glass: 0, color: 0 };
 
   document.querySelectorAll('.segmented').forEach(group => {
@@ -961,4 +944,4 @@
   }
 </script>
 </body>
-        </html>
+    </html>
